@@ -1,8 +1,14 @@
 # English Red Hat Massages documentation
 
-* Setting up my account
-* Assignment of massages
-* Managing my schedule
+* Users
+  * Setting up my account
+  * Assignment of massages
+  * Managing my schedule
+* Masseuses and masseurs
+  * Creating and managing massages
+  * Viewing the schedule
+
+# Users
 
 ## Setting up my account
 
@@ -41,3 +47,29 @@ Even though you can manage your assigned massages in the Massages view, it may b
 Clicking the event name brings up a detailed event dialog:
 
 ![Massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/massage_dialog.png)
+
+# Masseuses and masseurs
+
+## Creating and managing massages
+
+With masseur rights you have different options in the Massages view―you can edit and remove massages you provide, but can no longer assign any massages to yourself. To reflect this, the buttons attached to the massages you click on will be replaced with management buttons. These options are also available if you double-click your massages. You cannot change massages provided by someone else.
+
+The toolbar will also change to reflect your additional rights. 
+
+![Masseur toolbar](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/masseur_toolbar.png)
+
+The Select button toggles massage selection mode. In selection mode single-clicks on your massages no longer show an action toolbar as they select those massages instead. Selected massages can be removed at once using the Delete selected button. Selection also works on full days in week view if you click on the date header.
+
+Next is schedule creation. This opens a settings modal, where you can set the desired massage duration and a minimal break that will follow after each massage. This is self-explanatory, but the following setup may be harder to grasp:
+
+![Schedule](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/schedule.png)
+
+First of all, take note of the Import and Export buttons. These enable you to repeat a given schedule in the future.
+
+You can setup the schedule using the form below. The form is displayed for all work days and can be automatically duplicated by selecting another day in the Same as switch. Triggering the ignore button overrides this, completely removing the day from the schedule. You can check these efects as the form becomes (partially) disabled based on the selected settings.
+
+After you decide on which days you want to create new massages (and maybe which days should have the same schedule), you should also add information about your day shift. You can do so by changing the times in Shift fields. In a similar manner, you can change the number of and the duration of breaks you want to include. No massages will be created during break times. When you are finished, click Create and check the schedule inside the calendar.
+
+Last but not least is the New massage button, which brings up a dialog designed for single massage creation.
+
+![Add massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/add_massage_dialog.png)
