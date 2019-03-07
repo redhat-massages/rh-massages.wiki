@@ -31,3 +31,13 @@ To show the tooltip, click on the desired massage. Afterwards you can assign a m
 Double-clicking a massage shows its details, which is especially useful if you decide to switch to month view, where precise massage times are hidden.
 
 You should also take note of the color coding―free massages are green, massages with you as the client are orange and the remaining massages are red.
+
+## Managing my massages
+
+Even though you can manage your assigned massages in the Massages view, it may be easier to visit the My Massages page, where you can manage a specialized list of all your assigned massages.
+
+![My Massages](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/my_massages.png)
+
+Clicking the event name brings up a detailed event dialog:
+
+![Massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/massage_dialog.png)
