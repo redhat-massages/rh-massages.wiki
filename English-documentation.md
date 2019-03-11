@@ -7,6 +7,9 @@
 * Masseuses and masseurs
   * Creating and managing massages
   * Viewing the schedule
+* Administrators
+  * Managing facilities and massages
+  * Browsing older massages
 
 # Users
 
@@ -81,3 +84,19 @@ When you need to check your current schedule, you have two options. You can eith
 ![Masseur schedule](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/masseur_schedule.png)
 
 Also note that, just like a normal user, you can still print massages listed on this page.
+
+# Administrators
+
+## Managing facilities and massages
+
+As an administrator, you can visit the Facilities page, where you can change facilities. The process is fairly similar to massage management.
+
+![Facilities](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/facilities.png)
+
+It is necessary to first create at least a single facility before anyone is able to view massages. You can also change massages and create schedules, but are no longer so limited―you can change all massages (no matter the masseur/masseuse) and assign yourself to be the client. This does not apply if you are also a masseur or masseuse.
+
+## Browsing older massages
+
+Futhermore, you can now visit the Massages Archive. You will find a massage calendar containing past massages that are now uneditable, only removable. You can also completely clear the list.
+
+![Massage Archive](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/archive.png)
