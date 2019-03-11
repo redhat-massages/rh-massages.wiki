@@ -73,3 +73,11 @@ After you decide on which days you want to create new massages (and maybe which 
 Last but not least is the New massage button, which brings up a dialog designed for single massage creation.
 
 ![Add massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/add_massage_dialog.png)
+
+## Viewing the schedule
+
+When you need to check your current schedule, you have two options. You can either normally browse the event calendar, or you can visit your My Massages page. Because you cannot be a client of any massages, your My Massages page is slightly different: it shows you a list of all your upcoming massages sorted by date.
+
+![Masseur schedule](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/masseur_schedule.png)
+
+Also note that, just like a normal user, you can still print massages listed on this page.
