@@ -1,29 +1,33 @@
 # English Red Hat Massages documentation
 
-* Users
-  * Setting up my account
-  * Assignment of massages
-  * Managing my schedule
-* Masseuses and masseurs
-  * Creating and managing massages
-  * Viewing the schedule
-* Administrators
-  * Managing facilities and massages
-  * Browsing older massages
+## Contents
 
-# Users
+* [Users](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#users)
+  * [Setting up my account](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#setting-up-my-account)
+  * [Assignment of massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#assignment-of-massages)
+  * [Managing my schedule](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#managing-my-schedule)
+* [Masseuses and masseurs](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#masseuses-and-masseurs)
+  * [Creating and managing massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#creating-and-managing-massages)
+  * [Viewing the schedule](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#viewing-the-schedule)
+* [Administrators](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#administrators)
+  * [Managing facilities and massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#managing-facilities-and-massages)
+  * [Browsing older massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#browsing-older-massages)
 
-## Setting up my account
+Please note that this page should only be thought of as a general guideline. It is assumed you also try the listed features yourself. However, if you strongly believe this guideline ought to be more detailed, please let us know by creating an [issue](https://github.com/redhat-massages/rh-massages/issues)!
 
-![Settings page](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/settings.png)
+## Users
+
+### Setting up my account
 
 On the settings page you can setup your Red Hat Massages account.
+
+![Settings page](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/settings.png)
 
 Currently only massage notification options are supported. Check if you want to recieve email notifications when your assigned massages change (e.g. when a masseur changes the duration). You will also be notified after a new massage schedule gets released.
 
 The portal is linked with your Keycloak account. Use the Profile link to setup your Keycloak account.
 
-## Assignment of massages
+### Assignment of massages
 
 On the Massages page you can assign scheduled massages.
 
@@ -41,7 +45,7 @@ Double-clicking a massage shows its details, which is especially useful if you d
 
 You should also take note of the color coding―free massages are green, massages with you as the client are orange and the remaining massages are red.
 
-## Managing my massages
+### Managing my massages
 
 Even though you can manage your assigned massages in the Massages view, it may be easier to visit the My Massages page, where you can manage a specialized list of all your assigned massages.
 
@@ -51,9 +55,9 @@ Clicking the event name brings up a detailed event dialog:
 
 ![Massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/massage_dialog.png)
 
-# Masseuses and masseurs
+## Masseuses and masseurs
 
-## Creating and managing massages
+### Creating and managing massages
 
 With masseur rights you have different options in the Massages view―you can edit and remove massages you provide, but can no longer assign any massages to yourself. To reflect this, the buttons attached to the massages you click on will be replaced with management buttons. These options are also available if you double-click your massages. You cannot change massages provided by someone else.
 
@@ -77,7 +81,7 @@ Last but not least is the New massage button, which brings up a dialog designed 
 
 ![Add massage dialog](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/add_massage_dialog.png)
 
-## Viewing the schedule
+### Viewing the schedule
 
 When you need to check your current schedule, you have two options. You can either normally browse the event calendar, or you can visit your My Massages page. Because you cannot be a client of any massages, your My Massages page is slightly different: it shows you a list of all your upcoming massages sorted by date.
 
@@ -85,9 +89,9 @@ When you need to check your current schedule, you have two options. You can eith
 
 Also note that, just like a normal user, you can still print massages listed on this page.
 
-# Administrators
+## Administrators
 
-## Managing facilities and massages
+### Managing facilities and massages
 
 As an administrator, you can visit the Facilities page, where you can change facilities. The process is fairly similar to massage management.
 
@@ -95,7 +99,7 @@ As an administrator, you can visit the Facilities page, where you can change fac
 
 It is necessary to first create at least a single facility before anyone is able to view massages. You can also change massages and create schedules, but are no longer so limited―you can change all massages (no matter the masseur/masseuse) and assign yourself to be the client. This does not apply if you are also a masseur or masseuse.
 
-## Browsing older massages
+### Browsing older massages
 
 Futhermore, you can now visit the Massages Archive. You will find a massage calendar containing past massages that are now uneditable, only removable. You can also completely clear the list.
 
