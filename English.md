@@ -2,16 +2,16 @@
 
 ## Contents
 
-* [Users](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#users)
-  * [Setting up my account](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#setting-up-my-account)
+* [Users](https://github.com/redhat-massages/rh-massages/wiki/English#users)
+  * [Setting up my account](https://github.com/redhat-massages/rh-massages/wiki/English#setting-up-my-account)
   * [Assignment of massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#assignment-of-massages)
-  * [Managing my schedule](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#managing-my-schedule)
-* [Masseuses and masseurs](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#masseuses-and-masseurs)
-  * [Creating and managing massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#creating-and-managing-massages)
-  * [Viewing the schedule](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#viewing-the-schedule)
-* [Administrators](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#administrators)
-  * [Managing facilities and massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#managing-facilities-and-massages)
-  * [Browsing older massages](https://github.com/redhat-massages/rh-massages/wiki/English-documentation#browsing-older-massages)
+  * [Managing my schedule](https://github.com/redhat-massages/rh-massages/wiki/English#managing-my-schedule)
+* [Masseuses and masseurs](https://github.com/redhat-massages/rh-massages/wiki/English#masseuses-and-masseurs)
+  * [Creating and managing massages](https://github.com/redhat-massages/rh-massages/wiki/English#creating-and-managing-massages)
+  * [Viewing the schedule](https://github.com/redhat-massages/rh-massages/wiki/English#viewing-the-schedule)
+* [Administrators](https://github.com/redhat-massages/rh-massages/wiki/English#administrators)
+  * [Managing facilities and massages](https://github.com/redhat-massages/rh-massages/wiki/English#managing-facilities-and-massages)
+  * [Browsing older massages](https://github.com/redhat-massages/rh-massages/wiki/English#browsing-older-massages)
 
 Please note that this page should only be thought of as a general guideline. It is assumed you also try the listed features yourself. However, if you strongly believe this guideline ought to be more detailed, please let us know by creating an [issue](https://github.com/redhat-massages/rh-massages/issues)!
 
