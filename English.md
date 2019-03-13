@@ -19,17 +19,17 @@ Please note that this page should only be thought of as a general guideline. It 
 
 ### Setting up my account
 
-On the settings page you can setup your Red Hat Massages account.
+On the settings page, you can set up your Red Hat Massages account.
 
 ![Settings page](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/settings.png)
 
-Currently only massage notification options are supported. Check if you want to recieve email notifications when your assigned massages change (e.g. when a masseur changes the duration). You will also be notified after a new massage schedule gets released.
+Currently, only massage notification options are supported. Check if you want to receive email notifications when your assigned massages change (e.g. when a masseur changes the duration). You will also be notified after a new massage schedule gets released.
 
-The portal is linked with your Keycloak account. Use the Profile link to setup your Keycloak account.
+The portal is linked with your Keycloak account. Use the Profile link to set up your Keycloak account.
 
 ### Assignment of massages
 
-On the Massages page you can assign scheduled massages.
+On the Massages page, you can assign scheduled massages.
 
 First, you need to select the correct facility using the tab view on top. You can also choose to only see free massages.
 
@@ -39,7 +39,7 @@ After you select your facility, you can browse its massages in the calendar belo
 
 ![Calendar](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/calendar.png)
 
-To show the tooltip, click on the desired massage. Afterwards you can assign a massage using the tick button (or the cross button when unassigning a massage). Using the calendar button also creates an event template for Google Calendar.
+To show the tooltip, click on the desired massage. Afterward, you can assign a massage using the tick button (or the cross button when unassigning a massage). Using the calendar button also creates an event template for Google Calendar.
 
 Double-clicking a massage shows its details, which is especially useful if you decide to switch to month view, where precise massage times are hidden.
 
@@ -59,21 +59,21 @@ Clicking the event name brings up a detailed event dialog:
 
 ### Creating and managing massages
 
-With masseur rights you have different options in the Massages view―you can edit and remove massages you provide, but can no longer assign any massages to yourself. To reflect this, the buttons attached to the massages you click on will be replaced with management buttons. These options are also available if you double-click your massages. You cannot change massages provided by someone else.
+With masseur rights you have different options in the Massages view―you can edit and remove massages you provide, but can no longer assign any massages to yourself. To reflect this, the buttons attached to the massages you click on will be replaced with management buttons. These options are also available if you double-click your massages. You cannot change the massages provided by someone else.
 
 The toolbar will also change to reflect your additional rights. 
 
 ![Masseur toolbar](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/masseur_toolbar.png)
 
-The Select button toggles massage selection mode. In selection mode single-clicks on your massages no longer show an action toolbar as they select those massages instead. Selected massages can be removed at once using the Delete selected button. Selection also works on full days in week view if you click on the date header.
+The Select button toggles massage selection mode. In selection mode single-clicks on your massages no longer show an action toolbar as they select those massages instead. Selected massages can be removed at once using the Delete selected button. The selection also works on full days in week view if you click on the date header.
 
-Next is schedule creation. This opens a settings modal, where you can set the desired massage duration and a minimal break that will follow after each massage. This is self-explanatory, but the following setup may be harder to grasp:
+Next is schedule creation. This opens the settings modal, where you can set the desired massage duration and a minimal break that will follow after each massage. This is self-explanatory, but the following setup may be harder to grasp:
 
 ![Schedule](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/schedule.png)
 
 First of all, take note of the Import and Export buttons. These enable you to repeat a given schedule in the future.
 
-You can setup the schedule using the form below. The form is displayed for all work days and can be automatically duplicated by selecting another day in the Same as switch. Triggering the ignore button overrides this, completely removing the day from the schedule. You can check these efects as the form becomes (partially) disabled based on the selected settings.
+You can set up the schedule using the form below. The form is displayed for all work days and can be automatically duplicated by selecting another day in the Same as switch. Triggering the ignore button overrides this, completely removing the day from the schedule. You can check these effects as the form becomes (partially) disabled based on the selected settings.
 
 After you decide on which days you want to create new massages (and maybe which days should have the same schedule), you should also add information about your day shift. You can do so by changing the times in Shift fields. In a similar manner, you can change the number of and the duration of breaks you want to include. No massages will be created during break times. When you are finished, click Create and check the schedule inside the calendar.
 
@@ -101,6 +101,6 @@ It is necessary to first create at least a single facility before anyone is able
 
 ### Browsing older massages
 
-Futhermore, you can now visit the Massages Archive. You will find a massage calendar containing past massages that are now uneditable, only removable. You can also completely clear the list.
+Furthermore, you can now visit the Massages Archive. You will find a massage calendar containing past massages that are now uneditable, only removable. You can also completely clear the list.
 
 ![Massage Archive](https://github.com/redhat-massages/rh-massages/blob/master/wiki/en/archive.png)
